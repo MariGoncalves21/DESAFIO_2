@@ -1,88 +1,67 @@
-Desafio 2 | Formulário de Inscrição com Validação
+# Desafio 2 - Formulário de Inscrição
 
-"Status" (https://img.shields.io/badge/Status-Em%20desenvolvimento-yellow)
-"Ano" (https://img.shields.io/badge/Ano-2026-blue)
-"Programa" (https://img.shields.io/badge/Programa-Trilhas-6C63FF)
-
-Projeto desenvolvido como parte do Programa Trilhas — Desenvolvimento Front-end (2026), com foco na construção de um formulário de inscrição, seguindo o layout de referência disponibilizado no Figma.
-
-A aplicação utiliza HTML, CSS e JavaScript para estruturar, estilizar e validar os dados informados pelo usuário.
+![Status](https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-yellow)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E)
 
 ---
 
-Sobre o projeto
+## Sobre o projeto
 
-O objetivo é desenvolver uma interface de formulário funcional e responsiva, proporcionando uma experiência simples e intuitiva durante o preenchimento das informações.
+Projeto desenvolvido como parte do Programa Trilhas - Desenvolvimento Front-end (2026).
 
-O projeto também busca aplicar conceitos fundamentais do desenvolvimento Front-end, especialmente manipulação do DOM, validação de dados e armazenamento local.
+O desafio consiste na criação de um formulário de inscrição com validação de dados, utilizando HTML, CSS e JavaScript, seguindo o layout de referência disponibilizado no Figma.
 
-Funcionalidades
+## Funcionalidades
 
-- Formulário de inscrição com campos de informações pessoais.
-- Máscaras automáticas para CPF e telefone.
+- Cadastro de informações pessoais.
+- Máscaras para CPF e telefone.
 - Validação de campos obrigatórios.
-- Verificação de CPF e endereço de e-mail.
-- Validação da idade mínima de 18 anos.
-- Verificação da aceitação dos termos e condições.
+- Verificação de CPF e e-mail.
+- Validação de idade mínima de 18 anos.
+- Verificação dos termos e condições.
 - Mensagens de erro e confirmação.
-- Armazenamento e recuperação de dados com LocalStorage.
-- Interface responsiva para diferentes tamanhos de tela.
+- Armazenamento de dados com LocalStorage.
+- Layout responsivo.
 
-Tecnologias utilizadas
+## Tecnologias
 
-Tecnologia| Finalidade
-HTML5| Estruturação do conteúdo
-CSS3| Estilização e responsividade
-JavaScript| Validação e interatividade
-Git| Controle de versão
-GitHub| Hospedagem e gerenciamento do código
+| Tecnologia | Utilização |
+|---|---|
+| HTML5 | Estrutura da página |
+| CSS3 | Estilização |
+| JavaScript | Validação e interatividade |
+| Git | Controle de versão |
+| GitHub | Hospedagem do projeto |
 
-Estrutura do projeto
+## Estrutura do projeto
 
-DESAFIO-2/
-│
-├── assets/
-│   ├── aluno.svg
-│   └── logo.svg
-│
-├── styles/
-│   └── style.css
-│
-├── index.html
-├── arquivo.js
-├── README.md
-└── LICENSE
+    DESAFIO-2/
+    ├── assets/
+    │   ├── aluno.svg
+    │   └── logo.svg
+    ├── styles/
+    │   └── style.css
+    ├── index.html
+    ├── arquivo.js
+    ├── README.md
+    └── LICENSE
 
-Como executar
+## Como executar
 
-1. Clone este repositório:
+1. Clone o repositório.
+2. Abra a pasta do projeto no editor de código.
+3. Execute o arquivo index.html no navegador.
 
-git clone URL_DO_REPOSITORIO
+## Aprendizados
 
-2. Acesse a pasta do projeto:
+Prática de estruturação HTML, estilização CSS, manipulação do DOM, eventos JavaScript, expressões regulares, validação de formulários e armazenamento com LocalStorage.
 
-cd DESAFIO-2
+## Desenvolvimento
 
-3. Abra o arquivo "index.html" no navegador.
+Projeto individual desenvolvido como atividade prática do Programa Trilhas - Desenvolvimento Front-end (2026).
 
-Recomendação: para facilitar o desenvolvimento, utilize a extensão Live Server no Visual Studio Code.
+## Licença
 
-Aprendizados
-
-Durante o desenvolvimento, foram aplicados conhecimentos relacionados a:
-
-- Estruturação de páginas com HTML5.
-- Estilização e organização de layouts com CSS3.
-- Manipulação do DOM e tratamento de eventos.
-- Utilização de expressões regulares.
-- Validação de formulários com JavaScript.
-- Armazenamento de informações com LocalStorage.
-- Controle de versão e colaboração utilizando Git e GitHub.
-
-Desenvolvimento
-
-Projeto desenvolvido individualmente como atividade prática do Programa Trilhas — Desenvolvimento Front-end | 2026.
-
-Licença
-
-Este projeto está disponibilizado sob a licença MIT. Para mais informações, consulte o arquivo "LICENSE" (LICENSE).
+Este projeto está sob a licença MIT. Consulte o arquivo [LICENSE](LICENSE) para mais informações.
