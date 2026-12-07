@@ -79,15 +79,12 @@ O projeto também proporcionou a oportunidade de aprofundar os conhecimentos em 
 
 👩‍💻 Desenvolvimento
 
-Projeto desenvolvido individualmente como atividade prática do Programa Trilhas — Desenvolvimento Frontend | 2026.
+Projeto desenvolvido individualmente como atividade prática do Programa Trilhas — Desenvolvimento Front-end | 2026.
 
 ---
 
 ⭐ Projeto acadêmico desenvolvido para aprimorar conhecimentos em desenvolvimento Front-end.
 
+📄 Licença
 
----
-
-## 📄 Licença
-
-Este projeto está sob a licença MIT. Consulte o arquivo [LICENSE](LICENSE) para mais informações.
+Este projeto está sob a licença MIT. Consulte o arquivo "LICENSE" (LICENSE) para mais informações.
