@@ -36,7 +36,7 @@ O desafio consiste na criação de um formulário de inscrição com validação
 
 ## Estrutura do projeto
 
-    DESAFIO-2/
+    Formulário de inscrição/
     ├── assets/
     │   ├── aluno.svg
     │   └── logo.svg
