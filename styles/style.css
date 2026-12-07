@@ -1,0 +1,329 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.formulario {
+    width: 50%;
+    height: 100vh;
+    padding: 64px;
+    overflow-y: auto;
+    scrollbar-width: none;
+}
+
+.formulario::-webkit-scrollbar {
+    display: none;
+}
+
+.imagens {
+    background-color: #2135a6;
+    width: 50%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.imagens img {
+    object-fit: scale-down;
+    max-width: 100%;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #292524;
+    margin-bottom: 24px;
+}
+
+h2 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #292524;
+    margin-bottom: 24px;
+}
+
+p {
+    font-size: 16px;
+    color: #57534E;
+    margin-bottom: 24px;
+}
+
+fieldset {
+    border: none;
+    margin-bottom: 64px;
+}
+
+label {
+    display: block;
+    font-size: 16px;
+    color: #292524;
+    margin-bottom: 24px;
+}
+
+input,
+select {
+    width: 100%;
+    max-width: 528px;
+    height: 48px;
+    border: 1px solid #D6D3D1;
+    border-radius: 8px;
+    padding: 0 16px;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    color: #292524;
+    margin-top: 8px;
+}
+
+input[type="date"] {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    color: #292524;
+}
+
+.formulario__termo label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    position: relative;
+}
+
+.formulario__termo input[type="checkbox"] {
+    width: 19px;
+    height: 19px;
+    position: absolute;
+    top: 2.5px;
+    left: 2.5px;
+    border: 1.5px solid #D6D3D1;
+    accent-color: #F3541C;
+}
+
+.terms {
+    font-size: 16px;
+    color: #292524;
+    padding-left: 31px;
+}
+
+.terms a {
+    color: #E43A12;
+    text-decoration: none;
+}
+
+.formulario__termo .erro-mensagem {
+    position: absolute;
+    bottom: -20px;
+    left: 31px;
+}
+
+.formulario__botoes {
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
+}
+
+.formulario__botoes button {
+    width: 123px;
+    height: 48px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.cancel-btn,
+.submit-btn,
+.save-btn {
+    background-color: #FFFFFF;
+    border: 1px solid #E43A12;
+    color: #E43A12;
+}
+
+.cancel-btn:hover,
+.submit-btn:hover,
+.save-btn:hover {
+    background-color: #E43A12;
+    color: #FFFFFF;
+}
+
+.erro-mensagem {
+    color: red;
+    font-size: 0.9em;
+    display: none;
+}
+
+.erro-mensagem.ativo {
+    display: block;
+}
+
+.input-invalido {
+    border: 1px solid red;
+}
+
+.formulario__mensagem {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.formulario__mensagem p {
+    font-size: 16px;
+    color: #292524;
+    margin-bottom: 16px;
+}
+
+.formulario__mensagem .submit-btn {
+    background-color: #2563EB;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Responsividade para tablets */
+@media (max-width: 768px) {
+    body {
+        padding-bottom: 60px;
+    }
+
+    .formulario {
+        width: 50%;
+        padding: 32px;
+    }
+
+    .imagens {
+        position: static;
+        width: 50%;
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .imagens img {
+        max-width: 80%;
+        height: auto;
+    }
+
+    h1 {
+        font-size: 20px;
+        margin-bottom: 16px;
+    }
+
+    h2 {
+        font-size: 14px;
+        margin-bottom: 16px;
+    }
+
+    p {
+        font-size: 14px;
+        margin-bottom: 16px;
+    }
+
+    label {
+        font-size: 14px;
+    }
+
+    input,
+    select {
+        max-width: 100%;
+        height: 44px;
+        font-size: 14px;
+    }
+
+    .terms {
+        font-size: 14px;
+    }
+
+    .formulario__botoes {
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-bottom: 60px;
+    }
+
+    .formulario__botoes button {
+        width: 100px;
+        height: 44px;
+        font-size: 14px;
+    }
+}
+
+/* Responsividade para smartphones */
+@media (max-width: 480px) {
+    .container {
+        flex-direction: column-reverse;
+    }
+
+    .formulario {
+        width: 100%;
+        height: 70%;
+        padding: 16px;
+    }
+
+    .imagens {
+        width: 100%;
+        height: 30%;
+        padding: 20px 0;
+    }
+
+    h1 {
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+
+    h2 {
+        font-size: 12px;
+        margin-bottom: 12px;
+    }
+
+    p {
+        font-size: 12px;
+        margin-bottom: 12px;
+    }
+
+    label {
+        font-size: 12px;
+        margin-bottom: 16px;
+    }
+
+    input,
+    select {
+        height: 40px;
+        font-size: 12px;
+    }
+
+    .terms {
+        font-size: 12px;
+        padding-left: 25px;
+    }
+
+    .formulario__termo input[type="checkbox"] {
+        width: 16px;
+        height: 16px;
+        top: 2px;
+        left: 2px;
+    }
+
+    .formulario__botoes button {
+        width: 90px;
+        height: 40px;
+        font-size: 12px;
+        margin-bottom: 70px;
+    }
+}
